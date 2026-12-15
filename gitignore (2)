@@ -1,0 +1,22 @@
+# Compiled classes
+*.class
+out/
+bin/
+target/
+
+# Saved application data (generated at runtime)
+*.ser
+*.ser.bak
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
